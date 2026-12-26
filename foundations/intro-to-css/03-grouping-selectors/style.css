@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+.test,.test2{
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#id1{
+    background-color: black;
+    color: white;
+}
+#id2{
+    background-color: yellow;
+    color: black;
+}
